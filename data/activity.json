@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-23",
-  "restricted_count": 6721,
+  "restricted_count": 6810,
   "days": [
     {
       "date": "2025-12-21",
@@ -1839,8 +1839,8 @@
     },
     {
       "date": "2026-12-23",
-      "count": 37,
-      "level": 1
+      "count": 126,
+      "level": 3
     }
   ]
 }
