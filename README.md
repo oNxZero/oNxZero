@@ -58,6 +58,7 @@ Used across my public and private projects. Each logo links to its official site
 
 - [AOCrawler](https://github.com/oNxZero/AOCrawler) — Python Crawler for Albion Online
 - [county](https://github.com/oNxZero/county)
+- [indie-skills](https://github.com/oNxZero/indie-skills)
 - [NotEnoughRevivesReforged](https://github.com/oNxZero/NotEnoughRevivesReforged) — Not Enough Revives Reforged for Minecraft 1.21.1 / NeoForge: source, build tooling, tests and documentation
 - [pinger](https://github.com/oNxZero/pinger)
 - [rosis-lounge](https://github.com/oNxZero/rosis-lounge) — Minecraft 1.21.1 NeoForge lounge mod with multiplayer shishas, vapes, tobacco farming and drinks
