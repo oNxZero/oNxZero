@@ -58,6 +58,7 @@ Used across my public and private projects. Each logo links to its official site
 
 - [AOCrawler](https://github.com/oNxZero/AOCrawler) — Python Crawler for Albion Online
 - [county](https://github.com/oNxZero/county)
+- [dotfiles](https://github.com/oNxZero/dotfiles) — My Fedora desktop: Hyprland with the Caelestia shell, KDE layout, terminal and an installer
 - [indie-skills](https://github.com/oNxZero/indie-skills)
 - [NotEnoughRevivesReforged](https://github.com/oNxZero/NotEnoughRevivesReforged) — Not Enough Revives Reforged for Minecraft 1.21.1 / NeoForge: source, build tooling, tests and documentation
 - [pinger](https://github.com/oNxZero/pinger)
